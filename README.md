@@ -1,16 +1,13 @@
-## Hi there 👋
+# Jan Sarmir
 
-<!--
-**jansarmir/jansarmir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior PHP & Symfony Developer · Freelance Consultant · Open Source
 
-Here are some ideas to get you started:
+Building reusable PHP libraries and tools.
+Founder of [PimBay](https://pimbay.dev).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+PHP · Symfony · Pimcore · MariaDB · Docker · Linux
+
+## Connect
+- [LinkedIn](https://linkedin.com/in/jan-sarmir)
+- [Gravatar](https://gravatar.com/jansarmir)
